@@ -1,0 +1,7 @@
+{
+  "name": "Lung Sound Classifier",
+  "description": "A web application to classify respiratory diseases using lung sounds. It features user roles (Admin, Doctor, Patient), disease prediction from audio, data analysis, and appointment scheduling.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
