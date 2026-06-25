@@ -1,20 +1,82 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🫁 Lung Sound Classifier for Respiratory Diseases
 
-# Run and deploy your AI Studio app
+An AI-powered healthcare application that detects respiratory diseases from lung sound recordings using a **CNN-LSTM Deep Learning** model. The system analyzes lung audio, extracts meaningful features, and predicts possible respiratory conditions with high accuracy.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/drive/1bfdwmc_i-tGZuhK8M0gSgTEi0h3IzEa8
+## 📖 About the Project
 
-## Run Locally
+Respiratory diseases such as **Asthma, Pneumonia, COPD, and Bronchitis** can often be identified through abnormal lung sounds. This project leverages **Artificial Intelligence** and **Deep Learning** to automate lung sound analysis, providing quick and reliable predictions that can assist healthcare professionals in early diagnosis.
 
-**Prerequisites:**  Node.js
+---
 
+## ✨ Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- 🎤 Upload lung sound (.wav) files
+- 🔊 Audio preprocessing
+- 🎼 MFCC feature extraction
+- 🧠 CNN-LSTM disease classification
+- 📊 Prediction with confidence score
+- 📄 Download prediction report
+- 🌐 Simple and responsive web interface
+
+---
+
+## ⚙️ Tech Stack
+
+- 🐍 Python
+- 🌐 Flask
+- 🤖 TensorFlow & Keras
+- 📊 Scikit-learn
+- 🎵 Librosa
+- 📈 NumPy & Pandas
+
+---
+
+## 🚀 Workflow
+
+```
+Lung Sound
+     ↓
+Preprocessing
+     ↓
+MFCC Feature Extraction
+     ↓
+CNN-LSTM Model
+     ↓
+Disease Prediction
+```
+
+---
+
+## 📥 Installation
+
+```bash
+git clone <repository-url>
+
+cd lung-sound-classifier
+
+pip install -r requirements.txt
+
+python app.py
+```
+
+---
+
+## 🔮 Future Enhancements
+
+- 📱 Mobile Application
+- ☁️ Cloud Deployment
+- 👨‍⚕️ Doctor Dashboard
+- 📊 Patient History
+- 🎙️ Real-time Audio Recording
+
+---
+
+## 👨‍💻 Author
+
+**AVINASH BASUTKAR**
+
+💼 AI | Machine Learning | Deep Learning | Data Science
+
+⭐ *If you like this project, don't forget to Star the repository!*
